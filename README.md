@@ -42,7 +42,7 @@
 
 ## 📑 Table of Contents
 
-- [About](#-about-venom-music)
+- [About](#-about-heer-music)
 - [Architecture — How It Works](#-architecture--how-it-works)
 - [Features](#-features-in-depth)
 - [Supported Platforms](#-supported-platforms)
