@@ -127,7 +127,7 @@ Dev: |
   <b>{12} [Number of lines]</b> - Get logs from server
   <b>{13} [enable / disable]</b> - Automatically end the stream after 30s if no one is listening to songs
 AI: |
-  <b>Venom AI — Brain on your own server (local Ollama, private), with safety locks. Secrets are always redacted; the AI can only text back, never touch the bot.</b>
+  <b>Heer AI — Brain on your own server (local Ollama, private), with safety locks. Secrets are always redacted; the AI can only text back, never touch the bot.</b>
 
   <b>✧ {0}</b> - Talk to the AI assistant. Hinglish fully supported. It knows what you have been listening to.
 
