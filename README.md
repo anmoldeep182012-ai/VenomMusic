@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:39ff14,50:a855f7,100:22d3ee&height=160&text=HEER%20%E2%9C%98%20MUSIC&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=The%20Deadliest%20Telegram%20Music%20Bot&descSize=16&descAlignY=76" alt="HEER MUSIC banner"/>
 
-<img src="https://te.legra.ph/file/7d9c0fec898bbee09ba95.jpg" width="320" height="auto" alt="Heer Music">
+<img src="https://files.catbox.moe/ramxf4.jpg" width="320" height="auto" alt="Heer Music">
 
 <br>
 
@@ -25,10 +25,12 @@
 
 <br>
 
-<a href="https://t.me/venom_chatting"><img src="https://img.shields.io/badge/%F0%9F%91%A5%20Support%20Group-0ea5e9?style=for-the-badge&logo=telegram&logoColor=white"></a>
-<a href="https://t.me/TomatoFist"><img src="https://img.shields.io/badge/%F0%9F%93%A2%20Updates%20Channel-22c55e?style=for-the-badge&logo=telegram&logoColor=white"></a>
-<a href="https://t.me/ll_dark_poison_ll"><img src="https://img.shields.io/badge/%F0%9F%91%A8%F0%9F%92%BB%20Developer-b91c1c?style=for-the-badge&logo=telegram&logoColor=white"></a>
+<a href="https://t.me/InfinityChattingGc"><img src="https://img.shields.io/badge/%F0%9F%91%A5%20Support%20Group-0ea5e9?style=for-the-badge&logo=telegram&logoColor=white"></a>
+<a href="https://t.me/InfinityXBots"><img src="https://img.shields.io/badge/%F0%9F%93%A2%20Updates%20Channel-22c55e?style=for-the-badge&logo=telegram&logoColor=white"></a>
+<a href="https://t.me/Sexuatic"><img src="https://img.shields.io/badge/%F0%9F%91%A8%F0%9F%92%BB%20Developer-b91c1c?style=for-the-badge&logo=telegram&logoColor=white"></a>
 
+<br>
+<a href="https://github.com/anmoldeep182012-ai/VenomMusic/blob/main/PRIVACY.md"><img src="https://img.shields.io/badge/Privacy%20Policy-Read%20here-64748b?style=for-the-badge" alt="Privacy Policy"></a>
 <br>
 <br>
 
@@ -54,6 +56,7 @@
 - [Project Structure](#-project-structure)
 - [Repo Showcase](#-repo-showcase)
 - [Support & Credits](#-support--credits)
+- [Privacy Policy](./PRIVACY.md)
 
 ---
 
@@ -528,6 +531,8 @@ VenomMusic/
 ---
 
 ## 🆘 Support & Credits
+
+- 🔒 **Privacy Policy:** [Read Heer Music Privacy Policy](./PRIVACY.md)
 
 - 👥 **Support Group:** [Join here](https://t.me/venom_chatting)
 - 📢 **Updates Channel:** [Follow here](https://t.me/TomatoFist)
