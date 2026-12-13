@@ -140,7 +140,7 @@ def _rows(chat_id: int, videoid, elapsed: float, total_sec: float, playing: bool
 
 
 _SOURCE_STYLE = {
-    "Venom Api": "ᴠᴇɴᴏᴍ ᴀᴘɪ",
+    "Venom Api": "ʜᴇᴇʀ ᴀᴘɪ",
     "YouTube": "ʏᴏᴜᴛᴜʙᴇ",
     "Telegram": "ᴛᴇʟᴇɢʀᴀᴍ",
     "SoundCloud": "ꜱᴏᴜɴᴅᴄʟᴏᴜᴅ",
@@ -410,7 +410,7 @@ async def refresh_panel(chat_id: int, message_id: int, paused: bool = False) -> 
     total_sec = playing[0].get("seconds") or 0
     title = (playing[0].get("title") or "").title()
     duration_min = playing[0].get("dur") or "--:--"
-    user_name = playing[0].get("by") or "venom"
+    user_name = playing[0].get("by") or "Heer Music"
     body = (
         cached[0]
         if cached
@@ -460,7 +460,7 @@ async def snapshot_card(chat_id: int) -> int | None:
         total_sec = 0
     title = (playing[0].get("title") or "Unknown").title()
     duration_min = playing[0].get("dur") or "--:--"
-    user_name = playing[0].get("by") or "venom"
+    user_name = playing[0].get("by") or "Heer Music"
     thumb = await _maxres(videoid, None)
     body = _body(None, title, duration_min, user_name, thumb, videoid, src=_source_label(chat_id)) + _next_html(chat_id)
     played = float(playing[0].get("played", 0) or 0)
@@ -514,7 +514,7 @@ async def _ensure_body(_, chat_id: int, mid: int, videoid) -> tuple[str, float]:
         return cached[0], cached[2]
     playing = db.get(chat_id)
     total_sec = 0.0
-    title, duration_min, user_name = "Unknown", "--:--", "venom"
+    title, duration_min, user_name = "Unknown", "--:--", "Heer Music"
     if playing:
         try:
             total_sec = float(playing[0].get("seconds") or 0)
@@ -522,7 +522,7 @@ async def _ensure_body(_, chat_id: int, mid: int, videoid) -> tuple[str, float]:
             total_sec = 0
         title = (playing[0].get("title") or "Unknown").title()
         duration_min = playing[0].get("dur") or "--:--"
-        user_name = playing[0].get("by") or "venom"
+        user_name = playing[0].get("by") or "Heer Music"
     thumb = await _maxres(videoid, None)
     return _body(_, title, duration_min, user_name, thumb, videoid, src=_source_label(chat_id)) + _next_html(chat_id), total_sec
 
@@ -608,7 +608,7 @@ async def reattach_from_db(_, chat_id: int, mid: int) -> bool:
         total_sec = 0
     title = (playing[0].get("title") or "").title()
     duration_min = playing[0].get("dur") or "--:--"
-    user_name = playing[0].get("by") or "venom"
+    user_name = playing[0].get("by") or "Heer Music"
     thumb = await _maxres(videoid, None)
     body = _body(_, title, duration_min, user_name, thumb, videoid, src=_source_label(chat_id)) + _next_html(chat_id)
     played = float(playing[0].get("played", 0) or 0)
