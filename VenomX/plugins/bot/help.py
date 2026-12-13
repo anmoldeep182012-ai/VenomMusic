@@ -1,7 +1,7 @@
 
 # All rights reserved.
 #
-# Helper module — rich-message help panels (Bot API 10.3) + Venom branding.
+# Helper module — rich-message help panels (Bot API 10.3) + Heer Music branding.
 #
 
 import logging
