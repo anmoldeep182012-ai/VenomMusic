@@ -76,7 +76,7 @@ OWNER_ID = list(
 # make your bots privacy from telegra.ph and put your url here
 
 PRIVACY_LINK = getenv(
-    "PRIVACY_LINK", "https://telegra.ph/Privacy-Policy-for-VenomMusic-01-02"
+    "PRIVACY_LINK", "https://github.com/anmoldeep182012-ai/VenomMusic/blob/main/PRIVACY.md"
 )
 
 
@@ -130,11 +130,11 @@ GIT_TOKEN = getenv(
 
 # Only  Links formats are  accepted for this Var value.
 SUPPORT_CHANNEL = getenv(
-    "SUPPORT_CHANNEL", "https://t.me/TomatoFist"
+    "SUPPORT_CHANNEL", "https://t.me/InfinityXBots"
 )
 
 SUPPORT_GROUP = getenv(
-    "SUPPORT_GROUP", "https://t.me/venom_chatting"
+    "SUPPORT_GROUP", "https://t.me/InfinityChattingGc"
 )  
 
 
@@ -271,7 +271,7 @@ autoclean = []
 
 START_IMG_URL = getenv(
     "START_IMG_URL",
-    "https://te.legra.ph/file/7d9c0fec898bbee09ba95.jpg",
+    "https://files.catbox.moe/ramxf4.jpg",
 )
 
 PING_IMG_URL = getenv(
