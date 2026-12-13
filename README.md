@@ -1,27 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:39ff14,50:a855f7,100:22d3ee&height=160&text=VENOM%20%E2%9C%98%20MUSIC&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=The%20Deadliest%20Telegram%20Music%20Bot&descSize=16&descAlignY=76" alt="VENOM MUSIC banner"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:39ff14,50:a855f7,100:22d3ee&height=160&text=HEER%20%E2%9C%98%20MUSIC&fontSize=42&fontColor=ffffff&fontAlignY=45&desc=The%20Deadliest%20Telegram%20Music%20Bot&descSize=16&descAlignY=76" alt="HEER MUSIC banner"/>
 
-<img src="https://te.legra.ph/file/7d9c0fec898bbee09ba95.jpg" width="320" height="auto" alt="Venom Music">
+<img src="https://te.legra.ph/file/7d9c0fec898bbee09ba95.jpg" width="320" height="auto" alt="Heer Music">
 
 <br>
 
-<a href="https://github.com/venombolteop/VenomMusic"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7DFF00&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=78&lines=Instant+Play+%E2%9A%A1+%C2%B7+4K+Video+Calls+%F0%9F%8E%AC+%C2%B7+Rich+Player+Cards+%F0%9F%8E%A8;Warm+Media+API+Cache+%F0%9F%A7%A0+%C2%B7+Python+3.12+Runtime+%F0%9F%90%8D;Multi-Assistant+Fleet+%F0%9F%91%A5+%C2%B7+Non-Stop+Playback+%F0%9F%8E%A7" alt="Typing SVG"/></a>
+<a href="https://github.com/anmoldeep182012-ai/VenomMusic"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=7DFF00&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=78&lines=Instant+Play+%E2%9A%A1+%C2%B7+4K+Video+Calls+%F0%9F%8E%AC+%C2%B7+Rich+Player+Cards+%F0%9F%8E%A8;Warm+Media+API+Cache+%F0%9F%A7%A0+%C2%B7+Python+3.12+Runtime+%F0%9F%90%8D;Multi-Assistant+Fleet+%F0%9F%91%A5+%C2%B7+Non-Stop+Playback+%F0%9F%8E%A7" alt="Typing SVG"/></a>
 
 
 *A power-packed, feature-rich group voice-chat music bot built for **non-stop playback** — crystal-clear audio, full video streams, premium emoji UI and a battle-tested YouTube pipeline.*
 
 <br>
 
-[![Release](https://img.shields.io/github/v/release/venombolteop/VenomMusic?style=for-the-badge&label=Release&color=7dff00)](https://github.com/venombolteop/VenomMusic/releases/latest)
-[![Stars](https://img.shields.io/github/stars/venombolteop/VenomMusic?color=7dff00&logo=github&logoColor=7dff00&style=for-the-badge)](https://github.com/venombolteop/VenomMusic/stargazers)
-[![Forks](https://img.shields.io/github/forks/venombolteop/VenomMusic?color=a855f7&logo=github&logoColor=a855f7&style=for-the-badge)](https://github.com/venombolteop/VenomMusic/network/members)
-[![Issues](https://img.shields.io/github/issues/venombolteop/VenomMusic?color=06b6d4&logo=github&logoColor=06b6d4&style=for-the-badge)](https://github.com/venombolteop/VenomMusic/issues)
+[![Release](https://img.shields.io/github/v/release/anmoldeep182012-ai/VenomMusic?style=for-the-badge&label=Release&color=7dff00)](https://github.com/anmoldeep182012-ai/VenomMusic/releases/latest)
+[![Stars](https://img.shields.io/github/stars/anmoldeep182012-ai/VenomMusic?color=7dff00&logo=github&logoColor=7dff00&style=for-the-badge)](https://github.com/anmoldeep182012-ai/VenomMusic/stargazers)
+[![Forks](https://img.shields.io/github/forks/anmoldeep182012-ai/VenomMusic?color=a855f7&logo=github&logoColor=a855f7&style=for-the-badge)](https://github.com/anmoldeep182012-ai/VenomMusic/network/members)
+[![Issues](https://img.shields.io/github/issues/anmoldeep182012-ai/VenomMusic?color=06b6d4&logo=github&logoColor=06b6d4&style=for-the-badge)](https://github.com/anmoldeep182012-ai/VenomMusic/issues)
 [![License](https://img.shields.io/badge/License-MIT-blueviolet?style=for-the-badge)](./LICENSE)
 [![Python](https://img.shields.io/badge/Written%20in-Python%203.12-facc15?style=for-the-badge&logo=python&logoColor=facc15)](https://www.python.org/)
-[![Last Commit](https://img.shields.io/github/last-commit/venombolteop/VenomMusic?color=22d3ee&logo=github&logoColor=22d3ee&style=for-the-badge)](https://github.com/venombolteop/VenomMusic/commits/main)
-[![Repo Size](https://img.shields.io/github/repo-size/venombolteop/VenomMusic?color=ef4444&logo=github&logoColor=ef4444&style=for-the-badge)](https://github.com/venombolteop/VenomMusic)
-[![Views](https://komarev.com/ghpvc/?username=venombolteop&label=PROFILE+VIEWS&color=a855f7&style=for-the-badge)](https://github.com/venombolteop/VenomMusic)
+[![Last Commit](https://img.shields.io/github/last-commit/anmoldeep182012-ai/VenomMusic?color=22d3ee&logo=github&logoColor=22d3ee&style=for-the-badge)](https://github.com/anmoldeep182012-ai/VenomMusic/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/anmoldeep182012-ai/VenomMusic?color=ef4444&logo=github&logoColor=ef4444&style=for-the-badge)](https://github.com/anmoldeep182012-ai/VenomMusic)
+[![Views](https://komarev.com/ghpvc/?username=anmoldeep182012-ai&label=PROFILE+VIEWS&color=a855f7&style=for-the-badge)](https://github.com/anmoldeep182012-ai/VenomMusic)
 
 <br>
 
@@ -32,7 +32,7 @@
 <br>
 <br>
 
-<a href="https://dashboard.heroku.com/new?template=https://github.com/venombolteop/VenomMusic"><img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20Deploy%20On%20Heroku-6567a5?style=flat-square&logo=heroku&logoColor=white" height="34"></a>
+<a href="https://dashboard.heroku.com/new?template=https://github.com/anmoldeep182012-ai/VenomMusic"><img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20Deploy%20On%20Heroku-6567a5?style=flat-square&logo=heroku&logoColor=white" height="34"></a>
 <a href="#-deploy-with-docker"><img src="https://img.shields.io/badge/%F0%9F%90%B3%20Deploy%20With%20Docker-2496ed?style=flat-square&logo=docker&logoColor=white" height="34"></a>
 <a href="#-deploy-on-a-vps--local-host"><img src="https://img.shields.io/badge/%F0%9F%96%A5%EF%B8%8F%20Deploy%20On%20VPS-4c1?style=flat-square&logo=gnu-bash&logoColor=white" height="34"></a>
 
@@ -67,9 +67,9 @@
 
 ---
 
-## ☠️ About Venom Music
+## ☠️ About Heer Music
 
-**Venom Music** is a next-generation voice-chat music player for Telegram groups. It streams audio & video directly into group calls using a fleet of **assistant accounts** (userbot sessions).
+**Heer Music** is a next-generation voice-chat music player for Telegram groups. It streams audio & video directly into group calls using a fleet of **assistant accounts** (userbot sessions).
 
 | | |
 |:---|:---|
@@ -268,7 +268,7 @@ flowchart TD
 
 ```bash
 sudo apt-get update && sudo apt-get install -y python3.12 python3.12-venv ffmpeg git
-git clone https://github.com/venombolteop/VenomMusic && cd VenomMusic
+git clone https://github.com/anmoldeep182012-ai/VenomMusic && cd VenomMusic
 python3.12 -m venv venv && venv/bin/pip install -U -r requirements.txt
 cp sample.env .env && nano .env   # fill vars
 venv/bin/python -m VenomX
@@ -278,20 +278,20 @@ venv/bin/python -m VenomX
 
 ### ☁️ Deploy on Heroku
 
-<a href="https://dashboard.heroku.com/new?template=https://github.com/venombolteop/VenomMusic"><img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20Deploy%20On%20Heroku-6567a5?style=for-the-badge&logo=heroku&logoColor=white" width="230" height="40"></a>
+<a href="https://dashboard.heroku.com/new?template=https://github.com/anmoldeep182012-ai/VenomMusic"><img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F%20Deploy%20On%20Heroku-6567a5?style=for-the-badge&logo=heroku&logoColor=white" width="230" height="40"></a>
 
 One click → fill vars → deploy. Worker dyno included via `heroku.yml`.
 
 ### 🐳 Deploy with Docker
 
 ```bash
-git clone https://github.com/venombolteop/VenomMusic && cd VenomMusic
+git clone https://github.com/anmoldeep182012-ai/VenomMusic && cd VenomMusic
 cp sample.env .env                # then edit .env with your values
-docker build -t venommusic .
-docker run -d --name venommusic \
+docker build -t heermusic .
+docker run -d --name heermusic \
   --env-file .env \
   --restart unless-stopped \
-  venommusic
+  heermusic
 ```
 
 ### 🖥️ Deploy on a VPS / Local Host
@@ -304,7 +304,7 @@ sudo apt-get install -y python3.12 python3.12-venv ffmpeg git
 
 **2. Clone & install**
 ```bash
-git clone https://github.com/venombolteop/VenomMusic && cd VenomMusic
+git clone https://github.com/anmoldeep182012-ai/VenomMusic && cd VenomMusic
 python3.12 -m venv venv
 venv/bin/pip install -U pip wheel -r requirements.txt
 ```
@@ -323,12 +323,12 @@ venv/bin/python -m VenomX
 
 **5. Run as a systemd service** *(production-grade, auto-restart on boot/crash)*
 
-Create `/etc/systemd/system/venommusic.service` — one paste-and-done command that bakes in **your** actual home path (any user, any distro — `/home/ubuntu` is only Oracle's convention, elsewhere it's `/root` or your own user):
+Create `/etc/systemd/system/heermusic.service` — one paste-and-done command that bakes in **your** actual home path (any user, any distro — `/home/ubuntu` is only Oracle's convention, elsewhere it's `/root` or your own user):
 
 ```bash
-sudo tee /etc/systemd/system/venommusic.service >/dev/null <<EOF
+sudo tee /etc/systemd/system/heermusic.service >/dev/null <<EOF
 [Unit]
-Description=VenomMusic Telegram Music Bot
+Description=Heer Music Telegram Music Bot
 After=network-online.target
 Wants=network-online.target
 
@@ -348,16 +348,16 @@ StandardError=append:$HOME/VenomMusic/bot.log
 WantedBy=multi-user.target
 EOF
 
-sudo systemctl daemon-reload && sudo systemctl enable --now venommusic
+sudo systemctl daemon-reload && sudo systemctl enable --now heermusic
 ```
 
 Enable & control it:
 ```bash
 sudo systemctl daemon-reload
-sudo systemctl enable --now venommusic   # start now + on boot
-systemctl status venommusic              # health check
+sudo systemctl enable --now heermusic   # start now + on boot
+systemctl status heermusic              # health check
 tail -f ~/VenomMusic/bot.log             # live logs
-sudo systemctl restart venommusic        # apply .env/code changes
+sudo systemctl restart heermusic        # apply .env/code changes
 ```
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:39ff14,45:a855f7,100:22d3ee&height=5" alt="divider"/>
@@ -443,7 +443,7 @@ YouTube is challenging the anonymous session. Fix with a **warm cookie file**:
 
 1. Point `VENOM_COOKIES` at the local venom-media-api's auto-refreshed cookie file (`/var/lib/venom-api/cookies/youtube.txt`), or export your browser cookies into `cookies/cookies.txt` (Netscape format).
 2. If the error persists at streaming time, install a real browser for the PO-Token provider: `python3 -m playwright install chromium` and set `WPC_BROWSER_PATH` to the chrome binary path.
-3. Restart the bot after either change (`sudo systemctl restart venommusic`).
+3. Restart the bot after either change (`sudo systemctl restart heermusic`).
 </details>
 
 <details>
@@ -464,7 +464,7 @@ No — it's optional but recommended. Without it the bot streams/extracts everyt
 <details>
 <summary><b>🔄 How do I apply new code/env changes?</b></summary>
 
-systemd: `sudo systemctl restart venommusic` · tmux: detach and rerun `bash start` · Docker: `docker restart venommusic`.
+systemd: `sudo systemctl restart heermusic` · tmux: detach and rerun `bash start` · Docker: `docker restart heermusic`.
 </details>
 
 ---
@@ -511,7 +511,7 @@ VenomMusic/
 
 | Stars | Forks | Contributors | Commits | Issues/Closed | Last Commit |
 |:-----:|:-----:|:------------:|:-------:|:-------------:|:-----------:|
-| ![Stars](https://img.shields.io/github/stars/venombolteop/VenomMusic?style=flat-square&color=39ff14&label=%20) | ![Forks](https://img.shields.io/github/forks/venombolteop/VenomMusic?style=flat-square&color=a855f7&label=%20) | ![Contributors](https://img.shields.io/github/contributors/venombolteop/VenomMusic?style=flat-square&color=22d3ee&label=%20) | ![Commits](https://img.shields.io/github/commit-activity/t/venombolteop/VenomMusic?style=flat-square&color=39ff14&label=%20) | ![Issues](https://img.shields.io/github/issues-closed/venombolteop/VenomMusic?style=flat-square&color=a855f7&label=%20) | ![Last commit](https://img.shields.io/github/last-commit/venombolteop/VenomMusic?style=flat-square&color=22d3ee&label=%20) |
+| ![Stars](https://img.shields.io/github/stars/anmoldeep182012-ai/VenomMusic?style=flat-square&color=39ff14&label=%20) | ![Forks](https://img.shields.io/github/forks/anmoldeep182012-ai/VenomMusic?style=flat-square&color=a855f7&label=%20) | ![Contributors](https://img.shields.io/github/contributors/anmoldeep182012-ai/VenomMusic?style=flat-square&color=22d3ee&label=%20) | ![Commits](https://img.shields.io/github/commit-activity/t/anmoldeep182012-ai/VenomMusic?style=flat-square&color=39ff14&label=%20) | ![Issues](https://img.shields.io/github/issues-closed/anmoldeep182012-ai/VenomMusic?style=flat-square&color=a855f7&label=%20) | ![Last commit](https://img.shields.io/github/last-commit/anmoldeep182012-ai/VenomMusic?style=flat-square&color=22d3ee&label=%20) |
 
 *All counters are live — pulled fresh on every README render.*
 
@@ -519,7 +519,7 @@ VenomMusic/
 
 <div align="center">
 
-<img src="https://api.star-history.com/svg?repos=venombolteop/VenomMusic&type=Date&theme=dark" alt="Star History Chart" width="90%"/>
+<img src="https://api.star-history.com/svg?repos=anmoldeep182012-ai/VenomMusic&type=Date&theme=dark" alt="Star History Chart" width="90%"/>
 
 </div>
 
@@ -544,11 +544,11 @@ For bug reports include: bot logs (`bot.log` tail), your deployment type, and re
 
 <div align="center">
 
-**Venom Music** — *Built with 🖤 by ll_dark_poison_ll*
+**Heer Music** — *Built with 🖤 by ll_dark_poison_ll*
 
 <br>
 
-<a href="https://github.com/venombolteop/VenomMusic"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=A855F7&center=true&vCenter=true&width=560&lines=Thanks+for+visiting+%F0%9F%92%9C;Star+the+repo+if+it+rocked+your+VC+%E2%AD%90;Report+bugs+in+Issues+%2B+join+Support+Group" alt="Typing SVG"/></a>
+<a href="https://github.com/anmoldeep182012-ai/VenomMusic"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=A855F7&center=true&vCenter=true&width=560&lines=Thanks+for+visiting+%F0%9F%92%9C;Star+the+repo+if+it+rocked+your+VC+%E2%AD%90;Report+bugs+in+Issues+%2B+join+Support+Group" alt="Typing SVG"/></a>
 
 <br>
 
@@ -560,11 +560,11 @@ For bug reports include: bot logs (`bot.log` tail), your deployment type, and re
 <br>
 <br>
 
-<a href="https://github.com/venombolteop/VenomMusic/stargazers"><img src="https://img.shields.io/github/stars/venombolteop/VenomMusic?color=facc15&logo=github&logoColor=facc15&style=social" alt="Star the repo"></a>
+<a href="https://github.com/anmoldeep182012-ai/VenomMusic/stargazers"><img src="https://img.shields.io/github/stars/anmoldeep182012-ai/VenomMusic?color=facc15&logo=github&logoColor=facc15&style=social" alt="Star the repo"></a>
 &nbsp;
-<a href="https://github.com/venombolteop/VenomMusic/fork"><img src="https://img.shields.io/github/forks/venombolteop/VenomMusic?color=a855f7&logo=github&logoColor=a855f7&style=social" alt="Fork the repo"></a>
+<a href="https://github.com/anmoldeep182012-ai/VenomMusic/fork"><img src="https://img.shields.io/github/forks/anmoldeep182012-ai/VenomMusic?color=a855f7&logo=github&logoColor=a855f7&style=social" alt="Fork the repo"></a>
 &nbsp;
-<a href="https://github.com/venombolteop/VenomMusic/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blueviolet?style=flat-square" alt="MIT License"></a>
+<a href="https://github.com/anmoldeep182012-ai/VenomMusic/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blueviolet?style=flat-square" alt="MIT License"></a>
 
 <br><br>
 
