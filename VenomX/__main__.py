@@ -18,11 +18,12 @@ install_text_entities_patch()
 
 
 async def init():
-    if len(config.STRING_SESSIONS) == 0:
-        LOGGER("VenomX").error(
-            "No Assistant Clients Vars Defined!.. Exiting Process."
+    assistant_enabled = bool(config.STRING_SESSIONS)
+    if not assistant_enabled:
+        LOGGER("HeerMusic").warning(
+            "No assistant session configured. Starting bot-only mode; "
+            "voice-chat playback will remain unavailable until an assistant session is added."
         )
-        return
     if not config.SPOTIFY_CLIENT_ID and not config.SPOTIFY_CLIENT_SECRET:
         LOGGER("VenomX").warning(
             "No Spotify vars defined. Spotify links will be resolved without the official API, which can be slower and more fragile."
@@ -49,20 +50,26 @@ async def init():
             if hasattr(imported_module, "__HELP__") and imported_module.__HELP__:
                 HELPABLE[imported_module.__MODULE__.lower()] = imported_module
     LOGGER("VenomX.plugins").info("Successfully Imported All Modules ")
-    await userbot.start()
-    await Ayush.start()
-    LOGGER("VenomX").info("Assistant Started Sucessfully")
-    try:
-        await Ayush.stream_call(
-            "http://docs.evostream.com/sample_content/assets/sintel1m720p.mp4"
+    if assistant_enabled:
+        await userbot.start()
+        await Ayush.start()
+        LOGGER("VenomX").info("Assistant Started Sucessfully")
+        try:
+            await Ayush.stream_call(
+                "http://docs.evostream.com/sample_content/assets/sintel1m720p.mp4"
+            )
+        except NoActiveGroupCall:
+            LOGGER("VenomX").error(
+                "Please ensure the voice call in your log group is active."
+            )
+            exit()
+        except Exception as exc:
+            LOGGER("VenomX").warning("Startup media check failed (%s)", type(exc).__name__)
+    else:
+        LOGGER("HeerMusic").warning(
+            "Assistant startup and voice-chat check skipped; add STRING_SESSIONS "
+            "and restart to enable music playback."
         )
-    except NoActiveGroupCall:
-        LOGGER("VenomX").error(
-            "Please ensure the voice call in your log group is active."
-        )
-        exit()
-    except Exception as exc:
-        LOGGER("VenomX").warning("Startup media check failed (%s)", type(exc).__name__)
 
     LOGGER("VenomX").info("VenomX Started Successfully")
     await idle()
