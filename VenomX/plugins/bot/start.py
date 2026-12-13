@@ -1,7 +1,7 @@
 
 # All rights reserved.
 #
-# Start module — rich-message cards (Bot API 10.3) + Venom branding.
+# Start module — rich-message cards (Bot API 10.3) + Heer Music branding.
 #
 
 import asyncio
@@ -276,7 +276,7 @@ async def start_comm(client, message: Message, _):
                 )
     else:
         if not await send_rich(chat_id, await private_start_card(_)):
-            await message.reply_text(_["start_1"].format(app.name or "VenomMusic"))
+            await message.reply_text(_["start_1"].format(app.name or "Heer Music"))
 
         if await is_on_off(config.LOG):
             return await send_rich(
@@ -337,7 +337,7 @@ async def welcome(client, message: Message):
                     userbot.id,
                 )
                 body = rich_heading(
-                    f'{pemoji("🎵")} {rich_esc(app.name or "VenomMusic")}',
+                    f'{pemoji("🎵")} {rich_esc(app.name or "Heer Music")}',
                     level=3,
                 )
                 body += rich_note(
