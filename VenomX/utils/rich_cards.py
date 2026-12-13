@@ -1,6 +1,6 @@
 # All rights reserved.
 #
-# YukkiMusic-style action / stats cards rendered as Venom rich messages.
+# YukkiMusic-style action / stats cards rendered as rich messages.
 # Every emoji used here comes from VenomX/utils/smart_emoji_db.json (via
 # pemoji) so the cards never fall back to a plain system emoji.
 #
@@ -305,7 +305,7 @@ def startup_card(
     channel_url=None,
 ) -> str:
     """Startup banner sent to LOGGER_ID as a rich card."""
-    display = rich_esc(name or "VenomMusic")
+    display = rich_esc(name or "Heer Music")
     if username:
         display = (
             f'<a href="https://t.me/{_html.escape(str(username), quote=True)}">'
