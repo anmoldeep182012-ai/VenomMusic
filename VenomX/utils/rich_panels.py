@@ -17,6 +17,7 @@ from weakref import WeakValueDictionary
 from VenomX.utils.stream.playback import current
 
 from VenomX import LOGGER
+from config import SUPPORT_GROUP
 from VenomX.misc import db
 from VenomX.utils.inline.play import get_progress_bar
 from VenomX.utils.rich_cards import track_url
@@ -156,7 +157,7 @@ def _source_label(chat_id: int) -> str:
     """
     got = db.get(chat_id)
     if not got:
-        return "ᴠᴇɴᴏᴍ ᴘʀᴇᴍɪᴜᴍ"
+        return "ʜᴇᴇʀ ᴍᴜꜱɪᴄ"
     entry = got[0]
     tag = str(entry.get("source") or "").strip()
     if tag:
@@ -246,10 +247,10 @@ def _body(
     )
     body += rich_note(
         f"{pemoji('📡')} <i>ᴘʟᴀʏɪɴɢ ᴠɪᴀ <b>"
-        f"{rich_esc(src or 'ᴠᴇɴᴏᴍ ᴘʀᴇᴍɪᴜᴍ')}</b></i>"
+        f"{rich_esc(src or 'ʜᴇᴇʀ ᴍᴜꜱɪᴄ')}</b></i>"
     )
     body += rich_button_row(
-        rich_url_button(f"{pemoji('💬')} ꜱᴜᴘᴘᴏʀᴛ", "https://t.me/venom_chatting"),
+        rich_url_button(f"{pemoji('💬')} ꜱᴜᴘᴘᴏʀᴛ", SUPPORT_GROUP),
         align="center",
     )
     return body
