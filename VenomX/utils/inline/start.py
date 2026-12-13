@@ -21,7 +21,7 @@ from VenomX.utils.rich_msg import (
 
 
 def linked_bot() -> str:
-    name = rich_esc(app.name or "VenomMusic")
+    name = rich_esc(app.name or "Heer Music")
     if app.username:
         return f'<a href="https://t.me/{app.username}">{name}</a>'
     return name
@@ -37,7 +37,7 @@ async def private_start_card(_):
     intro = rich_esc(_["start_1"]).replace("{0}", linked_bot())
     paragraphs = [part.strip() for part in intro.split("\n\n") if part.strip()]
     body = rich_img(START_IMG_URL)
-    body += rich_heading(f'{pemoji("🎵")} {rich_esc(app.name or "VenomMusic")}', level=3)
+    body += rich_heading(f'{pemoji("🎵")} {rich_esc(app.name or "Heer Music")}', level=3)
     body += rich_note(f"{pemoji('✨')} {rich_esc(_['start_tagline'])}")
     if paragraphs:
         body += rich_note(f"{pemoji('👋')} {paragraphs[0]}")
